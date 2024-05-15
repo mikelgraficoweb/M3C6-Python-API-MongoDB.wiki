@@ -1,0 +1,56 @@
+# Herencia y polimorfismo en Python: Amplía la flexibilidad de tus clases
+
+## Introducción a la herencia y el polimorfismo en Python
+
+**La programación orientada a objetos **nos permite crear clases que pueden heredar propiedades, métodos y comportamientos de otras clases ya existentes. En Python, la herencia es una característica clave que nos permite crear clases hijas a partir de una clase padre.
+
+**La herencia en Python** se logra por medio de una sintaxis sencilla que involucra la creación de una nueva clase que hereda atributos y métodos de la clase padre. Para crear una clase hija en Python, simplemente agregamos el nombre de la clase padre en paréntesis después del nombre de la clase hija.
+
+**El polimorfismo**, por otro lado, es una característica que nos permite utilizar objetos de diferentes clases de manera intercambiable. Esto significa que el mismo método o función puede ser utilizado en diferentes tipos de objetos, sin preocuparnos por conocer los detalles exactos de cada uno de ellos. En Python, el polimorfismo está estrechamente relacionado con la herencia y la superposición de métodos.
+
+**La superposición de métodos** es una técnica que nos permite modificar el comportamiento de los métodos heredados de la clase padre en la clase hija. Esto se logra al definir un método con el mismo nombre en la clase hija como en la clase padre. Cuando se llama al método en la clase hija, el intérprete de Python buscará la definición del método en la clase hija primero y, si no la encuentra, lo buscará en la clase padre.
+
+En Python, también podemos acceder a los métodos heredados de la clase padre utilizando la función `super()`. Esto nos permite llamar al método de la clase padre directamente desde la clase hija, ahorrándonos tiempo y esfuerzo en la reescritura de código.
+
+
+>  La herencia y el polimorfismo en Python nos permiten crear clases con una mayor flexibilidad y versatilidad. Esto nos permite reutilizar código y diseñar sistemas más eficientes y escalables. Si buscas mejorar tus habilidades de programación en Python, ¡no puedes dejar de aprender sobre la herencia y el polimorfismo!
+
+
+## Cómo utilizar la herencia para crear clases hijas con componentes similares pero diferentes funcionalidades
+
+La herencia es una de las características más útiles de la programación orientada a objetos (POO) que nos permite crear clases hijas con componentes similares pero diferentes funcionalidades. En Python, esto se logra mediante la creación de una clase que hereda todas las propiedades y métodos de otra clase. Para hacer uso de esta, utilizamos la palabra clave ‘super’ para referirnos a la clase padre.
+
+Por ejemplo, si tenemos una clase ‘Animal’ con algunas propiedades y métodos, podemos crear una clase ‘Perro’ que hereda estas propiedades y métodos. Además, podemos agregar propiedades y métodos adicionales específicos de la clase de ‘Perro’.
+
+```
+class Animal:
+    def __init__(self, nombre, edad):
+        self.nombre = nombre
+        self.edad = edad
+
+    def hacer_sonido(self):
+        print("Este animal hace algún sonido")
+
+class Perro(Animal):
+    def __init__(self, nombre, edad, raza):
+        super().__init__(nombre, edad)
+        self.raza = raza
+
+    def hacer_sonido(self):
+        print("El perro hace guau guau")
+```
+En este ejemplo, la clase ‘Perro’ hereda las propiedades de la clase ‘Animal’ mediante la declaración de ‘(Animal)’ en su definición. Además, sobre escribe el método ‘hacer_sonido’, para que este método ahora muestre “El perro hace guau guau” en lugar de “Este animal hace algún sonido”.
+
+Esto significa que, al **crear una instancia **de la clase ‘Perro’, podemos acceder a las propiedades y métodos de la clase ‘Animal’ y también a las nuevas propiedades y métodos de la clase ‘Perro’.
+
+```
+mi_perro = Perro("Scottie", 3, "Terrier")
+print(mi_perro.nombre) # Scottie
+print(mi_perro.edad) # 3
+print(mi_perro.raza) # Terrier
+mi_perro.hacer_sonido() # El perro hace guau guau
+```
+
+> La herencia también nos permitirá modificar o añadir nuevos métodos o atributos a la clase hija sin afectar la clase padre. En el ejemplo anterior, la clase ‘Perro’ sobrescribió el método ‘hacer_sonido’, pero también incluimos una propiedad de perro ‘raza’ que no está presente en la clase ‘Animal’.
+
+
