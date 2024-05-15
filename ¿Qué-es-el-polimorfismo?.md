@@ -54,3 +54,11 @@ mi_perro.hacer_sonido() # El perro hace guau guau
 > La herencia también nos permitirá modificar o añadir nuevos métodos o atributos a la clase hija sin afectar la clase padre. En el ejemplo anterior, la clase ‘Perro’ sobrescribió el método ‘hacer_sonido’, pero también incluimos una propiedad de perro ‘raza’ que no está presente en la clase ‘Animal’.
 
 
+## Cómo el polimorfismo permite a distintos objetos responder de manera diferente a un mismo llamado de método
+
+El **polimorfismo** es una técnica de la programación orientada a objetos que permite a distintos objetos responder de manera diferente a un mismo llamado de método. En Python, esto se logra gracias al uso de clases y funciones, lo que aumenta significativamente la flexibilidad de nuestras implementaciones.
+
+Una de las ventajas del polimorfismo es que nos permite escribir código más genérico, lo que a su vez nos permite reutilizar nuestro código en una variedad de situaciones. Imagina que tienes una clase **Mascota** con un método **saludar()**. Si tienes varias clases que heredan de Mascota, como **Perro** y **Gato**, cada una puede definir su propia implementación del método saludar(). Entonces, cuando llames a saludar() en un objeto de tipo Perro, la implementación de Perro se ejecutará, mientras que en un objeto de tipo Gato, la implementación de Gato se ejecutará. Esto significa que puedes escribir un método que trabaje con cualquier objeto de la clase Mascota, independientemente de si es un Perro o un Gato.
+
+Veamos un ejemplo para entenderlo mejor. Supongamos que tenemos una clase Figura, que tiene un método abstracto area(). La idea detrás de esta clase es que cualquier figura que queramos modelar, sea un cuadrado, un círculo, un triángulo, etc., siempre tendrá una propiedad de área. Entonces, podemos crear una clase Cuadrado que herede de Figura y defina su propia implementación de area(), que calcularía el área del cuadrado. Lo mismo podemos hacer para otras figuras, como un Círculo o un Triángulo.
+
