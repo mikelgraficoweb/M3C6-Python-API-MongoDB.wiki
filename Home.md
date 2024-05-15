@@ -2,7 +2,7 @@ Welcome to the M3C6-Python-API-MongoDB wiki!
 
 # M3C6 Python Assignment
 # 9 preguntas teóricas o conceptos, índice:
-### 1. ¿Para qué usamos Clases en Python?
+### [1. ¿Para qué usamos Clases en Python?](https://github.com/mikelgraficoweb/M3C6-Python-API-MongoDB/wiki/1.-%C2%BFPara-qu%C3%A9-usamos-Clases-en-Python%3F)
 ### 2. ¿Qué método se ejecuta automáticamente cuando se crea una instancia de una clase?
 ### 3. ¿Cuáles son los tres verbos de API?
 ### [4.¿Es MongoDB una base de datos SQL o NoSQL?](https://github.com/mikelgraficoweb/M3C6-Python-API-MongoDB/wiki/4.-%C2%BFEs-MongoDB-una-base-de-datos-SQL-o-NoSQL%3F)
