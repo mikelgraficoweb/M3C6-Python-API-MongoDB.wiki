@@ -62,7 +62,7 @@ Una de las ventajas del polimorfismo es que nos permite escribir código más ge
 
 Veamos un ejemplo para entenderlo mejor. Supongamos que tenemos una clase **Figura**, que tiene un método abstracto **area()**. La idea detrás de esta clase es que cualquier figura que queramos modelar, sea un cuadrado, un círculo, un triángulo, etc., siempre tendrá una propiedad de área. Entonces, podemos crear una clase **Cuadrado** que herede de Figura y defina su propia implementación de **area()**, que calcularía el área del cuadrado. Lo mismo podemos hacer para otras figuras, como un **Círculo** o un **Triángulo.**
 
-``
+```
 class Figura:
     def area(self):
         pass
