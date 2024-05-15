@@ -75,4 +75,26 @@ class Cuadrado(Figura):
         return self.lado * self.lado`
 ```
 
+
 Una vez que hemos definido nuestras clases, podemos crear un método que acepte cualquier objeto de tipo Figura, y usar el método **area()** para calcular el área de esa figura particular:
+
+```
+def calcular_area(figura):
+    return figura.area()
+```
+
+Ahora, podemos crear cualquier objeto de tipo Figura y pasarlo a nuestro método **calcular_area().**
+
+```
+cuadrado = Cuadrado(5)
+circulo = Circulo(3)
+triangulo = Triangulo(4, 5)
+
+print(calcular_area(cuadrado))
+print(calcular_area(circulo))
+print(calcular_area(triangulo))
+```
+
+Esto nos dará los resultados correspondientes, calculando el área de cada una de nuestras figuras.
+
+>  El polimorfismo es una herramienta poderosa que nos permite reutilizar código y hacerlo más genérico. En Python, podemos implementar el polimorfismo a través del uso de clases, herencia y funciones, lo que nos da una gran flexibilidad en nuestro código. Si aún no has experimentado con el polimorfismo en Python, te animo a que lo pruebes y veas cómo puede hacer que tu código sea más flexible y fácil de leer.
