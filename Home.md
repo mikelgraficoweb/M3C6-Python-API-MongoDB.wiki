@@ -7,7 +7,7 @@ Welcome to the M3C6-Python-API-MongoDB wiki!
 ### 3. ¿Cuáles son los tres verbos de API?
 ### 4. ¿Es MongoDB una base de datos SQL o NoSQL?
 ### 5. ¿Qué es una API?
-### [¿Qué es Postman?](https://github.com/mikelgraficoweb/M3C6-Python-API-MongoDB/wiki/6.-%C2%BFQu%C3%A9-es-Postman%3F)
+### [6. ¿Qué es Postman?](https://github.com/mikelgraficoweb/M3C6-Python-API-MongoDB/wiki/6.-%C2%BFQu%C3%A9-es-Postman%3F)
 ### 7. ¿Qué es el polimorfismo?
 ### 8. ¿Qué es un método dunder?
 ### 9. ¿Qué es un decorador de python? 
