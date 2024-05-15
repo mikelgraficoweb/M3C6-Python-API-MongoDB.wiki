@@ -10,4 +10,4 @@ Welcome to the M3C6-Python-API-MongoDB wiki!
 ### [6. ¿Qué es Postman?](https://github.com/mikelgraficoweb/M3C6-Python-API-MongoDB/wiki/6.-%C2%BFQu%C3%A9-es-Postman%3F)
 ### 7. ¿Qué es el polimorfismo?
 ### 8. ¿Qué es un método dunder?
-### 9. ¿Qué es un decorador de python? 
+### [9. ¿Qué es un decorador de python?](https://github.com/mikelgraficoweb/M3C6-Python-API-MongoDB/wiki/9.-%C2%BFQu%C3%A9-es-un-decorador-de-python%3F)
