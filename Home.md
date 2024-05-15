@@ -5,7 +5,7 @@ Welcome to the M3C6-Python-API-MongoDB wiki!
 ### 1. ¿Para qué usamos Clases en Python?
 ### 2. ¿Qué método se ejecuta automáticamente cuando se crea una instancia de una clase?
 ### 3. ¿Cuáles son los tres verbos de API?
-### 4. ¿Es MongoDB una base de datos SQL o NoSQL?
+### [4.¿Es MongoDB una base de datos SQL o NoSQL?](https://github.com/mikelgraficoweb/M3C6-Python-API-MongoDB/wiki/4.-%C2%BFEs-MongoDB-una-base-de-datos-SQL-o-NoSQL%3F)
 ### 5. ¿Qué es una API?
 ### [6. ¿Qué es Postman?](https://github.com/mikelgraficoweb/M3C6-Python-API-MongoDB/wiki/6.-%C2%BFQu%C3%A9-es-Postman%3F)
 ### 7. ¿Qué es el polimorfismo?
